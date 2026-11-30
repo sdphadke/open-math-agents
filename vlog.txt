@@ -1,0 +1,13 @@
+21:54:39 #116848 run 46305598589.1: 8s  Tphases=pr=0 end=8exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=8
+21:54:39 #116848 run 46305598589.1: worker failed before a decision, retained for retry
+21:54:59 merger: batch-check request refused
+21:55:22 #116820 run 46305884174.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+21:55:22 #116820 run 46305884174.1: worker failed before a decision, retained for retry
+21:55:28 #116824 run 46306130684.1: 7s  Tphases=pr=0 end=7exit 1 
+    gh: HTTP 503
+    Tphases=pr=0 end=7
+21:55:28 #116824 run 46306130684.1: worker failed before a decision, retained for retry
